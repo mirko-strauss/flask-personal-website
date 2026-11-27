@@ -4,7 +4,7 @@ A personal portfolio website with its own content management system. Visitors se
 
 Built as part of the *Software Engineering & AI* program at WBS Coding School (module: Web Development with Flask).
 
-![Homepage](docs/screenshots/homepage.jpg)
+![Homepage](docs/images/homepage.jpg)
 
 ## Features
 
@@ -31,11 +31,11 @@ Built as part of the *Software Engineering & AI* program at WBS Coding School (m
 
 | Login with error message | Admin dashboard |
 |---|---|
-| ![Login](docs/screenshots/login-error.jpg) | ![Dashboard](docs/screenshots/admin-dashboard.jpg) |
+| ![Login](docs/images/login-error.jpg) | ![Dashboard](docs/images/admin-dashboard.jpg) |
 
 | Edit profile | Manage projects |
 |---|---|
-| ![Edit profile](docs/screenshots/edit-profile.jpg) | ![Manage projects](docs/screenshots/manage-projects.jpg) |
+| ![Edit profile](docs/images/edit-profile.jpg) | ![Manage projects](docs/images/manage-projects.jpg) |
 
 ## Tech stack
 
